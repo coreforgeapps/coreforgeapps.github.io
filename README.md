@@ -11,7 +11,7 @@ Professional retirement planning tool with Monte Carlo simulation and tax optimi
 
 **Live Site:** https://coreforgeapps.com/nestplan/
 
-### WeatherBolt (formerly HarborCast)
+### WeatherBolt
 Live radar, lightning alerts, and hourly and 7-day forecasts, with optional Water tools for tides and marine conditions.
 
 **Live Site:** https://coreforgeapps.com/weatherbolt/
